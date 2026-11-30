@@ -1,0 +1,11 @@
+# Ignore generated artifacts and local machine clutter
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+# Do not accidentally commit private/raw source files without review
+raw/*
+!raw/README.md
